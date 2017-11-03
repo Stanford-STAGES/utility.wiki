@@ -23,3 +23,11 @@
  
     # Install Ruby
     rvm install 2.3
+
+## Gems
+[NSRR tutorial](https://sleepdata.org/community/tools/ruby-script-tutorial-03)  
+   
+    gem install colorize nsrr edfize --no-document
+
+- [edfize](http://www.rubydoc.info/gems/edfize)
+- [nssr](http://www.rubydoc.info/gems/nsrr)
